@@ -24,7 +24,9 @@ const __dirname = path.dirname(__filename);
 
 // Security and middleware
 app.disable("x-powered-by");
-app.use(helmet());
+app.use(helmet({
+  contentSecurityPolicy: false
+}));
 
 app.use(cors({
   origin: process.env.CLIENT_URL || "http://localhost:5173",

@@ -8,7 +8,6 @@ import authRoutes from "./routes/auth.js";
 import productRoutes from "./routes/products.js";
 import orderRoutes from "./routes/orders.js";
 import adminRoutes from "./routes/admin.js";
-import paymentRoutes from "./routes/payments.js";
 import newsletterRoutes from "./routes/newsletter.js";
 import { errorHandler, notFound } from "./middleware/errors.js";
 import { requireDatabase } from "./middleware/database.js";
@@ -31,13 +30,12 @@ app.use("/api/newsletter", rateLimit({ windowMs: 60 * 60 * 1000, limit: 8, stand
 app.get("/api/health", (req, res) => res.json({
   status: "ok",
   database: mongoose.connection.readyState === 1 ? "connected" : "disconnected",
-  payments: Boolean(process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET)
+  payments: false
 }));
 app.use("/api/auth", requireDatabase, authRoutes);
 app.use("/api/products", requireDatabase, productRoutes);
 app.use("/api/orders", requireDatabase, orderRoutes);
 app.use("/api/admin", requireDatabase, adminRoutes);
-app.use("/api/payments", requireDatabase, paymentRoutes);
 app.use("/api/newsletter", requireDatabase, newsletterRoutes);
 app.use(notFound);
 app.use(errorHandler);

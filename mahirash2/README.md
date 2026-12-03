@@ -1,0 +1,131 @@
+# Vite React Project
+
+A modern React application built with Vite, Tailwind CSS, and various other libraries.
+
+## 🚀 Features
+
+- ⚡ Vite for fast development and building
+- 🎨 Tailwind CSS for styling
+- 📱 Responsive design
+- 🔥 Firebase integration
+- 📧 EmailJS for contact forms
+- 💳 Razorpay payment integration
+- 🎭 Animations with AOS and Animate.css
+- 🦊 Owl Carousel for sliders
+
+## 🛠️ Tech Stack
+
+- **Framework:** React 19
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS, Bootstrap
+- **Animations:** AOS, Animate.css, WOW.js
+- **Routing:** React Router DOM
+- **Icons:** React Icons
+- **Backend:** Firebase
+- **Payments:** Razorpay
+- **Email:** EmailJS
+
+## 📦 Installation
+
+```bash
+npm install
+```
+
+## 🚀 Development
+
+```bash
+npm run dev
+```
+
+## 🏗️ Build
+
+```bash
+npm run build
+```
+
+## 🌐 Vercel Deployment
+
+This project is configured for Vercel deployment. Follow these steps:
+
+### Prerequisites
+- Vercel account
+- GitHub repository (optional but recommended)
+
+### Automatic Deployment
+
+1. **Connect to Vercel:**
+   ```bash
+   npm i -g vercel
+   vercel
+   ```
+
+2. **Follow the prompts:**
+   - Link to existing project or create new one
+   - Confirm build settings (auto-detected from `vercel.json`)
+   - Deploy
+
+### Environment Variables
+
+Set these in your Vercel dashboard under **Settings → Environment Variables**:
+
+```env
+VITE_EMAILJS_SERVICE_ID=your_service_id_here
+VITE_EMAILJS_TEMPLATE_ID=your_template_id_here
+VITE_EMAILJS_PUBLIC_KEY=your_public_key_here
+```
+
+### Manual Configuration
+
+The project includes:
+- `vercel.json` - Vercel configuration
+- `package.json` - Build scripts optimized for Vercel
+- `.env.example` - Environment variable template
+
+### Build Process
+
+Vercel will automatically:
+1. Install dependencies
+2. Run `npm run build`
+3. Deploy the `dist` folder
+4. Handle SPA routing with rewrites
+
+### Custom Domain
+
+After deployment:
+1. Go to Vercel dashboard
+2. Navigate to **Settings → Domains**
+3. Add your custom domain
+4. Configure DNS records as instructed
+
+## 🔧 Configuration
+
+### Environment Setup
+
+1. Copy `.env.example` to `.env.local`
+2. Fill in your API keys and configuration
+3. For Vercel, add these as environment variables in the dashboard
+
+### Firebase Setup
+
+1. Create Firebase project
+2. Copy configuration to environment variables
+3. Update `firebase.json` and rules files as needed
+
+## 📝 Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a pull request
+
+## 📄 License
+
+This project is licensed under the MIT License.

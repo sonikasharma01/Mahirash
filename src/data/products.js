@@ -1,15 +1,17 @@
+const IMAGE_BASE_URL = "https://dwnodl2aoy4t5.cloudfront.net/uploads/products";
+
 const perfumeImages = {
-  rose: "/images/products/rose-scene.webp",
-  amber: "/images/products/amber-wood.webp",
-  blue: "/images/products/noir-blue.webp",
-  ornateDuo: "/images/products/oud-gold-pair.webp",
-  collection: "/images/products/luxury-collection.webp",
-  silk: "/images/products/petal-pear-bloom.webp",
-  ornateGold: "/images/products/oud-flacon.webp",
-  santal: "/images/products/santal-lavender.webp",
-  blush: "/images/products/blush-crystal.webp",
-  morning: "/images/products/morning-garden.webp",
-  everyday: "/images/products/everyday-blush.webp"
+  rose: `${IMAGE_BASE_URL}/rose-scene.webp`,
+  amber: `${IMAGE_BASE_URL}/amber-wood.webp`,
+  blue: `${IMAGE_BASE_URL}/noir-blue.webp`,
+  ornateDuo: `${IMAGE_BASE_URL}/oud-gold-pair.webp`,
+  collection: `${IMAGE_BASE_URL}/luxury-collection.webp`,
+  silk: `${IMAGE_BASE_URL}/petal-pear-bloom.webp`,
+  ornateGold: `${IMAGE_BASE_URL}/oud-flacon.webp`,
+  santal: `${IMAGE_BASE_URL}/santal-lavender.webp`,
+  blush: `${IMAGE_BASE_URL}/blush-crystal.webp`,
+  morning: `${IMAGE_BASE_URL}/morning-garden.webp`,
+  everyday: `${IMAGE_BASE_URL}/everyday-blush.webp`
 };
 
 export const demoProducts = [

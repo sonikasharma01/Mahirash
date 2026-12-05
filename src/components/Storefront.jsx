@@ -35,7 +35,7 @@ export function Header() {
         {links.map(([label, href]) => <NavLink key={label} to={href} onClick={() => setMenuOpen(false)}>{label}</NavLink>)}
         <NavLink className="mobile-account-link" to="/account" onClick={() => setMenuOpen(false)}>My account</NavLink>
       </nav>
-      <Link to="/" className="brand-logo-link" aria-label="Mahirash home"><img className="brand-logo" src="/images/mahirash-logo.png" alt="Mahirash" /></Link>
+      <Link to="/" className="brand-logo-link" aria-label="Mahirash home"><img className="brand-logo" src="https://dwnodl2aoy4t5.cloudfront.net/uploads/mahirash-logo.webp" alt="Mahirash" /></Link>
       <div className="header-actions">
         <button className="icon-button" aria-label="Search products" onClick={() => setSearchOpen(!searchOpen)}><FiSearch /></button>
         <Link className="icon-button header-account" to="/account" aria-label="Account"><FiUser /></Link>
@@ -118,7 +118,7 @@ export function CartLine({ item, updateQuantity, removeFromCart }) {
 export function Footer() {
   return <footer className="site-footer" id="footer">
     <div className="footer-main">
-      <div className="footer-brand"><Link to="/" className="brand-logo-link" aria-label="Mahirash home"><img className="brand-logo" src="/images/mahirash-logo.png" alt="Mahirash" /></Link><p>Thoughtful fragrances for the moments that stay with you. Made with care, worn your way.</p><div className="social-links"><a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noreferrer"><FaInstagram /></a><a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noreferrer"><FaFacebookF /></a><a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noreferrer"><FaPinterestP /></a></div></div>
+      <div className="footer-brand"><Link to="/" className="brand-logo-link" aria-label="Mahirash home"><img className="brand-logo" src="https://dwnodl2aoy4t5.cloudfront.net/uploads/mahirash-logo.webp" alt="Mahirash" /></Link><p>Thoughtful fragrances for the moments that stay with you. Made with care, worn your way.</p><div className="social-links"><a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noreferrer"><FaInstagram /></a><a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noreferrer"><FaFacebookF /></a><a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noreferrer"><FaPinterestP /></a></div></div>
       <div className="footer-link-group"><h3>Explore</h3><Link to="/shop">Shop all</Link><Link to="/shop?sort=popular">Best sellers</Link><Link to="/#collections">Collections</Link><Link to="/#about">Our story</Link></div>
       <div className="footer-link-group"><h3>Customer care</h3><Link to="/account">My account</Link><Link to="/shipping">Shipping &amp; delivery</Link><Link to="/returns">Returns &amp; exchanges</Link><a href="mailto:hello@mahirash.com">Contact us</a></div>
       <div className="footer-link-group"><h3>The fine print</h3><Link to="/privacy">Privacy policy</Link><Link to="/terms">Terms of service</Link><Link to="/faq">Frequently asked questions</Link></div>

@@ -19,7 +19,7 @@ export function HomePage() {
   const bestsellers = [...products].sort((a, b) => (a.popularity || 99) - (b.popularity || 99)).slice(0, 4);
   return <>
     <section className="home-hero">
-      <img className="home-hero-background" src="/images/products/noir-blue.webp" alt="" aria-hidden="true" loading="eager" fetchPriority="high" />
+      <img className="home-hero-background" src="https://dwnodl2aoy4t5.cloudfront.net/uploads/products/noir-blue.webp" alt="" aria-hidden="true" loading="eager" fetchPriority="high" />
       <div className="home-hero-copy">
         <h1>Discover your<br /><em>signature scent.</em></h1>
         <p>Elegance in every drop. A fragrance that defines you.</p>
